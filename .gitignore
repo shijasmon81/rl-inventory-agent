@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/evaluations.npz
+.DS_Store
+models/ppo_final.zip
